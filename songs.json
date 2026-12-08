@@ -4,7 +4,7 @@
     "title": "El noi de la mare",
     "artist": "Juan Falú & Sílvia Pérez Cruz",
     "releaseYear": 2024,
-    "youtubeUrl": "https://youtube.com",
+    "youtubeUrl": "https://www.youtube.com/watch?v=YfI-gb9RVGM&list=RDYfI-gb9RVGM&start_radio=1",
     "category": "christmas",
     "notes": ""
   },
@@ -13,7 +13,7 @@
     "title": "Cul",
     "artist": "Oques Grasses",
     "releaseYear": 2012,
-    "youtubeUrl": "https://youtube.com",
+    "youtubeUrl": "https://www.youtube.com/watch?v=yDQzak_iJB8&list=RDyDQzak_iJB8&start_radio=1",
     "category": "modern",
     "notes": ""
   },
@@ -22,25 +22,25 @@
     "title": "Marieta cistellera",
     "artist": "Alosa",
     "releaseYear": 2025,
-    "youtubeUrl": "https://youtube.com",
+    "youtubeUrl": "https://www.youtube.com/watch?v=NM_nouJZaKM&list=RDNM_nouJZaKM&start_radio=1",
     "category": "classic",
-    "notes": ""
+    "notes": "Traditional song."
   },
   {
     "day": 4,
     "title": "Milionària",
     "artist": "Rosalía",
     "releaseYear": 2019,
-    "youtubeUrl": "https://youtube.com",
+    "youtubeUrl": "https://www.youtube.com/watch?v=eQCpjOBJ5UQ&list=RDeQCpjOBJ5UQ&start_radio=1",
     "category": "modern",
-    "notes": ""
+    "notes": "Sadly the only song that Rosalía made in catalan."
   },
   {
     "day": 5,
     "title": "Manual per especialistes",
     "artist": "Socunbohemio",
     "releaseYear": 2026,
-    "youtubeUrl": "https://youtube.com",
+    "youtubeUrl": "https://www.youtube.com/watch?v=f8aVbLGJ3-s&list=RDf8aVbLGJ3-s&start_radio=1",
     "category": "modern",
     "notes": ""
   },
@@ -49,7 +49,7 @@
     "title": "Tan de dia com de nit",
     "artist": "Alosa",
     "releaseYear": 2026,
-    "youtubeUrl": "https://youtube.com",
+    "youtubeUrl": "https://www.youtube.com/watch?v=oDOild3sLkM&list=RDoDOild3sLkM&start_radio=1",
     "category": "christmas",
     "notes": ""
   },
@@ -58,7 +58,7 @@
     "title": "La dansa del vestit",
     "artist": "Txarango",
     "releaseYear": 2012,
-    "youtubeUrl": "https://youtube.com",
+    "youtubeUrl": "https://www.youtube.com/watch?v=Xqw8u2NUlAs&list=RDXqw8u2NUlAs&start_radio=1",
     "category": "classic",
     "notes": ""
   },
@@ -67,7 +67,7 @@
     "title": "T'estimo molt",
     "artist": "Lax'n'Busto",
     "releaseYear": 2009,
-    "youtubeUrl": "https://youtube.com",
+    "youtubeUrl": "https://www.youtube.com/watch?v=B7QBtUp4GsY&list=RDB7QBtUp4GsY&start_radio=1",
     "category": "classic",
     "notes": ""
   },
@@ -76,7 +76,7 @@
     "title": "El cant dels ocells",
     "artist": "Pau Casals",
     "releaseYear": 1954,
-    "youtubeUrl": "https://youtube.com",
+    "youtubeUrl": "https://www.youtube.com/watch?v=qKoX01170l0&list=RDqKoX01170l0&start_radio=1",
     "category": "classic",
     "notes": ""
   },
@@ -85,7 +85,7 @@
     "title": "Benvolgut",
     "artist": "Manel",
     "releaseYear": 2011,
-    "youtubeUrl": "https://youtube.com",
+    "youtubeUrl": "https://www.youtube.com/watch?v=irrPUyetKoA&start_radio=1",
     "category": "classic",
     "notes": ""
   },
@@ -94,7 +94,7 @@
     "title": "Com el dia i la nit",
     "artist": "Oques Grasses & Julieta",
     "releaseYear": 2024,
-    "youtubeUrl": "https://youtube.com",
+    "youtubeUrl": "https://www.youtube.com/watch?v=F8QeWZKMp0U&list=RDF8QeWZKMp0U&start_radio=1",
     "category": "modern",
     "notes": ""
   },
@@ -103,7 +103,7 @@
     "title": "Estrelles",
     "artist": "Max Navarro",
     "releaseYear": 2025,
-    "youtubeUrl": "https://youtube.com",
+    "youtubeUrl": "https://www.youtube.com/watch?v=n6Dl684PiIE&list=RDn6Dl684PiIE&start_radio=1",
     "category": "christmas",
     "notes": ""
   },
@@ -112,7 +112,7 @@
     "title": "L'empordà",
     "artist": "Sopa de Cabra",
     "releaseYear": 1989,
-    "youtubeUrl": "https://youtube.com",
+    "youtubeUrl": "https://www.youtube.com/watch?v=3gJ70Aqs9z0&list=RD3gJ70Aqs9z0&start_radio=1",
     "category": "classic",
     "notes": ""
   },
@@ -121,7 +121,7 @@
     "title": "Vinc d'un poble",
     "artist": "Judit Neddermann",
     "releaseYear": 2018,
-    "youtubeUrl": "https://youtube.com",
+    "youtubeUrl": "https://www.youtube.com/watch?v=0OE1E7Yjbh8&list=RD0OE1E7Yjbh8&start_radio=1",
     "category": "modern",
     "notes": ""
   },
@@ -130,16 +130,16 @@
     "title": "Coti x coti",
     "artist": "The Tyets",
     "releaseYear": 2023,
-    "youtubeUrl": "https://youtube.com",
+    "youtubeUrl": "https://www.youtube.com/watch?v=Kx73OzRj7qE&list=RDKx73OzRj7qE&start_radio=1",
     "category": "modern",
-    "notes": ""
+    "notes": "This is a modern 'Sardana', which is the traditional catalan dance."
   },
   {
     "day": 16,
     "title": "Boig per tu",
     "artist": "Sau",
     "releaseYear": 1990,
-    "youtubeUrl": "https://youtube.com",
+    "youtubeUrl": "https://www.youtube.com/watch?v=XtbAhey3c88&list=RDXtbAhey3c88&start_radio=1",
     "category": "classic",
     "notes": ""
   },
@@ -148,25 +148,25 @@
     "title": "L'Eva i la Jana",
     "artist": "Ginestà",
     "releaseYear": 2021,
-    "youtubeUrl": "https://youtube.com",
+    "youtubeUrl": "https://www.youtube.com/watch?v=hL55QXbnUuA&list=RDhL55QXbnUuA&start_radio=1",
     "category": "modern",
-    "notes": ""
+    "notes": "Big hit that claims bisexual visibility"
   },
   {
     "day": 18,
     "title": "No ve d'un pam",
     "artist": "La Trinca",
     "releaseYear": 1979,
-    "youtubeUrl": "https://youtube.com",
+    "youtubeUrl": "https://www.youtube.com/watch?v=UaltYW1Yqvk&list=RDUaltYW1Yqvk&start_radio=1",
     "category": "classic",
-    "notes": ""
+    "notes": "You need to translate the lyrics."
   },
   {
     "day": 19,
     "title": "Quan somrius",
     "artist": "Josep Thió",
     "releaseYear": 2000,
-    "youtubeUrl": "https://youtube.com",
+    "youtubeUrl": "https://www.youtube.com/watch?v=14hmLEs0u-8&list=RD14hmLEs0u-8&start_radio=1",
     "category": "christmas",
     "notes": ""
   },
@@ -175,7 +175,7 @@
     "title": "Bon dia",
     "artist": "Els Pets",
     "releaseYear": 1997,
-    "youtubeUrl": "https://youtube.com",
+    "youtubeUrl": "https://www.youtube.com/watch?v=XgwnYXOfIkk&list=RDXgwnYXOfIkk&start_radio=1",
     "category": "classic",
     "notes": ""
   },
@@ -184,7 +184,7 @@
     "title": "Jenífer",
     "artist": "Els Catarres",
     "releaseYear": 2011,
-    "youtubeUrl": "https://youtube.com",
+    "youtubeUrl": "https://www.youtube.com/watch?v=FhJR6OO1X8Y&list=RDFhJR6OO1X8Y&start_radio=1",
     "category": "classic",
     "notes": ""
   },
@@ -193,7 +193,7 @@
     "title": "L'estaca",
     "artist": "Lluís Llach",
     "releaseYear": 1968,
-    "youtubeUrl": "https://youtube.com",
+    "youtubeUrl": "https://www.youtube.com/watch?v=J-fFsUFAnUc&list=RDJ-fFsUFAnUc&start_radio=1",
     "category": "classic",
     "notes": ""
   },
@@ -202,7 +202,7 @@
     "title": "In the night",
     "artist": "Oques Grasses",
     "releaseYear": 2019,
-    "youtubeUrl": "https://youtube.com",
+    "youtubeUrl": "https://www.youtube.com/watch?v=mj1ycQOY77o&list=RDmj1ycQOY77o&start_radio=1",
     "category": "modern",
     "notes": ""
   },
@@ -211,7 +211,7 @@
     "title": "El desembre congelat",
     "artist": "Judit & Meritxell Neddermann",
     "releaseYear": 2019,
-    "youtubeUrl": "https://youtube.com",
+    "youtubeUrl": "https://www.youtube.com/watch?v=u6LDjAHfe7c&list=RDu6LDjAHfe7c&start_radio=1",
     "category": "christmas",
     "notes": ""
   }
