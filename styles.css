@@ -1,0 +1,119 @@
+:root {
+  color-scheme: light;
+  --paper: #f7f1e4;
+  --ink: #183e32;
+  --green: #234d3e;
+  --red: #984b45;
+  --quiet: #5d675e;
+  --line: #c9c4b4;
+  font-family: "Segoe UI", Candara, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+[hidden] { display: none !important; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { font: inherit; }
+button, a, h2 { overflow-wrap: anywhere; }
+button:focus-visible, a:focus-visible, [tabindex="-1"]:focus-visible {
+  outline: 3px solid var(--red);
+  outline-offset: 5px;
+}
+
+.page { width: min(100% - 2rem, 66rem); margin: 0 auto; }
+.intro { padding: clamp(2rem, 7vw, 5rem) 0 2.5rem; }
+.edition { margin: 0 0 1.5rem; font-size: 0.95rem; }
+.intro-layout { display: flex; justify-content: space-between; align-items: flex-end; gap: 2rem; }
+h1, #song-title { font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif; font-weight: 400; }
+h1 { margin: 0; font-size: clamp(3.25rem, 8.5vw, 6.5rem); line-height: 0.98; letter-spacing: -0.045em; }
+.intro-note { padding-bottom: 0.2rem; font-size: 1.05rem; line-height: 1.6; }
+.intro-note p { margin: 0; }
+.intro-note p + p { margin-top: 0.6rem; color: var(--quiet); }
+.calendar-heading { border-top: 1px solid var(--line); padding: 1.3rem 0; display: flex; align-items: baseline; justify-content: space-between; gap: 0.75rem 1.5rem; flex-wrap: wrap; }
+.calendar-heading h2 { font-size: 1.1rem; margin: 0; font-weight: 600; }
+.calendar-heading p { color: var(--quiet); font-size: 0.9rem; margin: 0; }
+.calendar { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.75rem; }
+.calendar li { min-width: 0; }
+.day {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  width: 100%;
+  min-height: 6rem;
+  aspect-ratio: 1;
+  padding: 0.65rem 0.25rem;
+  border: 1px solid var(--green);
+  border-radius: 0.2rem 0.2rem 0.6rem 0.2rem;
+  background: var(--green);
+  color: var(--paper);
+  cursor: pointer;
+}
+.day:not(:disabled)::before { content: ""; position: absolute; width: 72%; aspect-ratio: 1; border: 1px solid currentColor; border-radius: 50%; opacity: 0.18; }
+.day-number { position: relative; font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif; font-size: clamp(2.2rem, 6vw, 3.6rem); line-height: 1; font-variant-numeric: lining-nums tabular-nums; }
+.day-state { position: relative; font-size: 0.75rem; line-height: 1.4; }
+.day:disabled { background: #eee9dc; border-color: var(--line); color: var(--quiet); cursor: not-allowed; }
+.day.is-today { background: var(--red); border-color: var(--red); }
+@media (hover: hover) {
+  .day:not(:disabled):hover { background: #15382c; border-color: #15382c; }
+  .day.is-today:hover { background: #7d3935; border-color: #7d3935; }
+}
+.calendar-hint { color: var(--quiet); margin: 1.4rem 0 0; line-height: 1.6; max-width: 65ch; font-size: 0.9rem; }
+.page-footer { margin-top: 2.5rem; padding: 1.5rem 0 2rem; border-top: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; gap: 1rem; color: var(--quiet); font-size: 0.85rem; }
+.page-footer p { margin: 0; }
+.page-footer span { font-size: 1.4rem; color: var(--red); }
+.notice { margin: 0; padding: 1.5rem; border: 1px solid var(--line); line-height: 1.6; overflow-wrap: anywhere; }
+.notice h2 { font-size: 1.25rem; margin-top: 0; }
+.error-notice { border-color: var(--red); }
+.text-button { min-width: 4.5rem; min-height: 2.75rem; padding: 0.5rem 0.75rem; color: var(--ink); background: transparent; border: 1px solid var(--line); border-radius: 0.25rem; cursor: pointer; }
+.text-button:hover { border-color: var(--ink); }
+
+html:has(dialog[open]) { overflow: hidden; }
+dialog {
+  width: min(100% - 2rem, 36rem);
+  max-height: calc(100vh - 2rem);
+  max-height: calc(100dvh - 2rem);
+  margin: auto;
+  padding: clamp(1.25rem, 5vw, 2.25rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 1.5rem 5rem #10291f40;
+  overflow-wrap: anywhere;
+}
+dialog::backdrop { background: #10291fbf; }
+.dialog-top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
+.dialog-top p { margin: 0; font-size: 0.9rem; color: var(--quiet); }
+#song-title { margin: 0; font-size: clamp(2rem, 7vw, 2.75rem); line-height: 1.15; }
+.song-artist { font-size: 1.15rem; line-height: 1.5; margin: 0.6rem 0 0; }
+.song-facts { display: flex; gap: 1.5rem; flex-wrap: wrap; margin: 1.5rem 0; }
+.song-facts dt { color: var(--quiet); font-size: 0.8rem; margin-bottom: 0.2rem; }
+.song-facts dd { margin: 0; }
+.draft-message { color: var(--quiet); line-height: 1.7; margin-bottom: 0; }
+.video-preview { margin-top: 1.5rem; }
+.thumbnail-link { display: block; border-radius: 0.25rem; overflow: hidden; }
+.thumbnail-link img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #eee9dc; }
+.youtube-link { display: block; width: fit-content; margin-top: 1rem; padding: 0.75rem 0; color: var(--red); font-weight: 600; text-underline-offset: 0.2em; }
+.link-hint { font-size: 0.8rem; font-weight: 400; }
+.thumbnail-error { color: var(--quiet); font-size: 0.9rem; line-height: 1.5; }
+.song-notes { white-space: pre-wrap; line-height: 1.7; border-top: 1px solid var(--line); padding-top: 1.25rem; margin: 1.5rem 0 0; }
+
+@media (min-width: 36rem) { .calendar { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; } }
+@media (min-width: 56rem) { .calendar { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+@media (max-width: 35.99rem) {
+  .intro-layout { display: block; }
+  .intro-note { margin-top: 1.5rem; font-size: 1rem; }
+  .intro-note br { display: none; }
+  .intro { padding-bottom: 1.75rem; }
+}
+@media (forced-colors: active) {
+  .day { border: 2px solid ButtonText; }
+  .day:disabled { border-color: GrayText; color: GrayText; }
+}
